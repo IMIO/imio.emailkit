@@ -39,7 +39,7 @@ Source = "https://github.com/IMIO/imio.emailkit"
 Tracker = "https://github.com/IMIO/imio.emailkit/issues"
 
 [project.entry-points."zc.buildout"]
-default = "imio.recipe.emailkit:Recipe"
+default = "imio_recipe_emailkit:Recipe"
 
 [tool.uv]
 managed = false
@@ -55,6 +55,7 @@ version = { attr = "imio.recipe.emailkit.__version__" }
 
 [tool.setuptools]
 include-package-data = true
+py-modules = ["imio_recipe_emailkit"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
